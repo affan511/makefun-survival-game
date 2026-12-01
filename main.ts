@@ -1,3 +1,11 @@
+// Emberwild: a night that gets longer the further you walk from the fire.
+// This file is only the doorway. It hands the static game in game/ — the forest,
+// the daylight that drains away, the wood and stone and berries, the campfire light
+// the wolves will not cross — to the vendored harness, which copies it into the
+// output folder and writes the dossier the judges read. The game itself is not
+// defined here; this file just makes sure the right folders arrive in the right
+// place, and tells you when something is missing instead of failing quietly.
+
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
